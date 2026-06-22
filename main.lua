@@ -118,4 +118,8 @@ function love.draw()
     love.graphics.rectangle("fill", player.x, player.y, player.w, player.h)
     love.graphics.rectangle("fill", bot.x, bot.y, bot.w, bot.h)
     love.graphics.circle("fill", ball.x, ball.y, ball.radius)
+    local x = love.graphics.getWidth() / 2
+    for y=0, love.graphics.getHeight(), 50 do
+        love.graphics.line(x, y, x, y+25)
+    end
 end
